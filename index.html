@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manoj Kalal - Data Engineer | AI/ML Portfolio</title>
+    <meta name="description" content="AI/ML-driven Data Engineer building real-time & batch platforms at scale. 5+ years experience with Python, PySpark, Databricks, Snowflake, and MLOps.">
+    <meta name="keywords" content="Data Engineer, AI, ML, Python, PySpark, Databricks, Snowflake, MLOps, Kafka, Airflow">
+    <meta name="author" content="Manoj Kalal">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Manoj Kalal - Data Engineer | AI/ML Portfolio">
+    <meta property="og:description" content="AI/ML-driven Data Engineer building real-time & batch platforms at scale. Ship reliable pipelines, lower costs, and accelerate ML from notebook to production.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://manoj-kalal.github.io">
+    <meta property="og:image" content="./assets/profile.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Manoj Kalal - Data Engineer | AI/ML Portfolio">
+    <meta name="twitter:description" content="AI/ML-driven Data Engineer building real-time & batch platforms at scale.">
+    <meta name="twitter:image" content="./assets/profile.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+                        'fade-in': 'fadeIn 0.6s ease-out forwards',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        .animate-on-scroll.animate {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .dark .gradient-bg {
+            background: linear-gradient(135deg, #4c1d95 0%, #1e1b4b 100%);
+        }
+    </style>
+    
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Manoj Kalal",
+        "jobTitle": "Data Engineer",
+        "description": "AI/ML-driven Data Engineer building real-time & batch platforms at scale",
+        "email": "manoj8kalal@gmail.com",
+        "telephone": "+1 605 202-0654",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "USA"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/in/manoj-30088b214/"
+        ],
+        "knowsAbout": ["Data Engineering", "Machine Learning", "Python", "PySpark", "Databricks", "Snowflake", "MLOps"]
+    }
+    </script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
+    <!-- Skip to content link -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-blue-600 text-white px-4 py-2 rounded-md z-50">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-700 z-40" role="navigation" aria-label="Main navigation">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-xl font-bold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors">
+                        Manoj Kalal
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Home</a>
+                        <a href="#about" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">About</a>
+                        <a href="#skills" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Skills</a>
+                        <a href="#projects" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Projects</a>
+                        <a href="#experience" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Experience</a>
+                        <a href="#contact" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- Theme Toggle & Mobile Menu Button -->
+                <div class="flex items-center space-x-4">
+                    <button id="theme-toggle" class="p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors" aria-label="Toggle dark mode">
+                        <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                        <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+                    
+                    <button id="mobile-menu-button" class="md:hidden p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors" aria-label="Open mobile menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Home</a>
+                <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">About</a>
+                <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Skills</a>
+                <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Projects</a>
+                <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Experience</a>
+                <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+    
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center hero-gradient relative overflow-hidden">
+            <!-- Animated Background Elements -->
+            <div class="absolute inset-0 hero-bg-animation"></div>
+            <div class="absolute inset-0 bg-gradient-to-br from-blue-900/20 via-purple-900/20 to-indigo-900/20"></div>
+            
+            <!-- Floating Particles -->
+            <div class="absolute inset-0 overflow-hidden">
+                <div class="floating-particle particle-1"></div>
+                <div class="floating-particle particle-2"></div>
+                <div class="floating-particle particle-3"></div>
+                <div class="floating-particle particle-4"></div>
+                <div class="floating-particle particle-5"></div>
+            </div>
+            
+            <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+                <div class="animate-on-scroll">
+                    <!-- Enhanced Profile Image with Multiple Effects -->
+                    <div class="profile-container mb-8">
+                        <div class="profile-ring"></div>
+                        <div class="profile-glow"></div>
+                        <img src="https://i.postimg.cc/HnhtRsQw/Gemini-Generated-Image-qybi5mqybi5mqybi.png" alt="Manoj Kalal" class="profile-image" loading="eager">
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4">
+                        Hi, I'm <span class="text-yellow-300">Manoj Kalal</span>
+                    </h1>
+                    <h2 class="text-xl sm:text-2xl lg:text-3xl font-light mb-6 text-blue-100">
+                        Data Engineer | AI/ML
+                    </h2>
+                    <p class="text-lg sm:text-xl mb-8 max-w-3xl mx-auto leading-relaxed text-gray-100">
+                        AI/ML-driven Data Engineer building real-time & batch platforms at scale. I ship reliable pipelines, lower costs, and accelerate ML from notebook to production.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                        <a href="#projects" class="bg-white text-blue-600 px-8 py-3 rounded-xl font-semibold hover:bg-blue-50 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                            View Projects
+                        </a>
+                        <a href="./Manoj_kalal_resume.pdf" download class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white hover:text-blue-600 transition-all duration-300 transform hover:scale-105">
+                            Download Résumé
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-gray-50 dark:bg-gray-800">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-bold mb-4">About Me</h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="animate-on-scroll">
+                        <img src="./assets/profile.jpg" alt="Manoj Kalal working" class="rounded-2xl shadow-2xl w-full max-w-md mx-auto" loading="lazy">
+                    </div>
+                    
+                    <div class="animate-on-scroll">
+                        <p class="text-lg leading-relaxed mb-6 text-gray-700 dark:text-gray-300">
+                            With 5+ years of experience across Python, PySpark, Databricks, Snowflake, Airflow, Kafka, and MLflow, I specialize in building scalable data infrastructure that drives business impact. My expertise spans the entire data lifecycle from ingestion to ML deployment.
+                        </p>
+                        
+                        <p class="text-lg leading-relaxed mb-8 text-gray-700 dark:text-gray-300">
+                            I've delivered measurable results including improving data reliability by 60%, reducing query costs by 40%, and accelerating model deployment speed by 75%. Comfortable across AWS, Azure, and GCP, I excel at lakehouse architectures, MLOps, and collaborating with stakeholders to translate business needs into robust technical solutions.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="text-center p-4 bg-white dark:bg-gray-700 rounded-xl shadow-md">
+                                <div class="text-3xl font-bold text-blue-600 dark:text-blue-400 mb-2">5+</div>
+                                <div class="text-sm text-gray-600 dark:text-gray-400">Years Experience</div>
+                            </div>
+                            <div class="text-center p-4 bg-white dark:bg-gray-700 rounded-xl shadow-md">
+                                <div class="text-3xl font-bold text-blue-600 dark:text-blue-400 mb-2">60%</div>
+                                <div class="text-sm text-gray-600 dark:text-gray-400">Data Reliability Improvement</div>
+                            </div>
+                            <div class="text-center p-4 bg-white dark:bg-gray-700 rounded-xl shadow-md">
+                                <div class="text-3xl font-bold text-blue-600 dark:text-blue-400 mb-2">40%</div>
+                                <div class="text-sm text-gray-600 dark:text-gray-400">Cost Reduction</div>
+                            </div>
+                            <div class="text-center p-4 bg-white dark:bg-gray-700 rounded-xl shadow-md">
+                                <div class="text-3xl font-bold text-blue-600 dark:text-blue-400 mb-2">75%</div>
+                                <div class="text-sm text-gray-600 dark:text-gray-400">Faster ML Deployment</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 bg-white dark:bg-gray-900">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-bold mb-4">Technical Skills</h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="animate-on-scroll bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4 text-blue-600 dark:text-blue-400">Programming & Tools</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm">Python</span>
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm">SQL</span>
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm">PySpark</span>
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm">Java</span>
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm">Shell</span>
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm">Git</span>
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm">Linux</span>
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full text-sm">Jupyter</span>
+                        </div>
+                    </div>
+                    
+                    <div class="animate-on-scroll bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4 text-green-600 dark:text-green-400">ML/DL</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-sm">Scikit-learn</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-sm">TensorFlow</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-sm">PyTorch</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-sm">XGBoost</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-sm">Hugging Face</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-sm">BERT</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-full text-sm">spaCy</span>
+                        </div>
+                    </div>
+                    
+                    <div class="animate-on-scroll bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4 text-purple-600 dark:text-purple-400">Data Eng & MLOps</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm">Databricks</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm">Delta Lake</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm">dbt</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm">Airflow</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm">Kafka</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm">MLflow</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm">Docker</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm">Kubernetes</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded-full text-sm">Terraform</span>
+                        </div>
+                    </div>
+                    
+                    <div class="animate-on-scroll bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4 text-orange-600 dark:text-orange-400">Cloud Platforms</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-sm">AWS S3</span>
+                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-sm">AWS Glue</span>
+                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-sm">Lambda</span>
+                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-sm">Redshift</span>
+                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-sm">SageMaker</span>
+                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-sm">Azure Databricks</span>
+                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-sm">BigQuery</span>
+                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded-full text-sm">GCP Pub/Sub</span>
+                        </div>
+                    </div>
+                    
+                    <div class="animate-on-scroll bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4 text-red-600 dark:text-red-400">Warehousing/Modeling</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded-full text-sm">Snowflake</span>
+                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded-full text-sm">Redshift</span>
+                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded-full text-sm">BigQuery</span>
+                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded-full text-sm">Dimensional Modeling</span>
+                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded-full text-sm">SCD-2</span>
+                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded-full text-sm">Data Vault</span>
+                        </div>
+                    </div>
+                    
+                    <div class="animate-on-scroll bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4 text-indigo-600 dark:text-indigo-400">BI/Visualization</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded-full text-sm">Tableau</span>
+                            <span class="px-3 py-1 bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded-full text-sm">Power BI</span>
+                            <span class="px-3 py-1 bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded-full text-sm">Looker</span>
+                            <span class="px-3 py-1 bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded-full text-sm">Matplotlib</span>
+                            <span class="px-3 py-1 bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded-full text-sm">Seaborn</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-gray-50 dark:bg-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-bold mb-4">Featured Projects</h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto rounded-full mb-8"></div>
+                    
+                    <!-- Project Filters -->
+                    <div class="flex flex-wrap justify-center gap-2 mb-8">
+                        <button class="filter-btn active px-4 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700 transition-colors" data-filter="all">All</button>
+                        <button class="filter-btn px-4 py-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-blue-600 hover:text-white transition-colors" data-filter="streaming">Streaming</button>
+                        <button class="filter-btn px-4 py-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-blue-600 hover:text-white transition-colors" data-filter="warehousing">Warehousing</button>
+                        <button class="filter-btn px-4 py-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-blue-600 hover:text-white transition-colors" data-filter="mlops">MLOps</button>
+                        <button class="filter-btn px-4 py-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-blue-600 hover:text-white transition-colors" data-filter="cost-optimization">Cost-Optimization</button>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card animate-on-scroll bg-white dark:bg-gray-900 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-category="streaming mlops">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">Real-Time Network Anomaly Analytics</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">Kafka + Spark Structured Streaming on Databricks ingesting millions of telemetry records/day for anomaly detection.</p>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded text-xs">Kafka</span>
+                                <span class="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded text-xs">Spark</span>
+                                <span class="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded text-xs">Databricks</span>
+                                <span class="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded text-xs">Delta Lake</span>
+                                <span class="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded text-xs">MLflow</span>
+                            </div>
+                            
+                            <ul class="text-sm text-gray-600 dark:text-gray-400 mb-6 space-y-1">
+                                <li>• Faster incident response with real-time alerts</li>
+                                <li>• Reliable streaming with checkpointing</li>
+                                <li>• Exactly-once processing guarantees</li>
+                            </ul>
+                            
+                            <div class="flex gap-3">
+                                <a href="#" class="flex-1 bg-blue-600 text-white px-4 py-2 rounded-lg text-center hover:bg-blue-700 transition-colors text-sm">Demo</a>
+                                <a href="#" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-4 py-2 rounded-lg text-center hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors text-sm">Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card animate-on-scroll bg-white dark:bg-gray-900 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-category="warehousing cost-optimization">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">Snowflake + dbt Lakehouse Modernization</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">Migrated 40+ legacy ETLs to Snowflake + dbt; standardized models, tests, and docs.</p>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded text-xs">Snowflake</span>
+                                <span class="px-2 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded text-xs">dbt</span>
+                                <span class="px-2 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded text-xs">Airflow</span>
+                            </div>
+                            
+                            <ul class="text-sm text-gray-600 dark:text-gray-400 mb-6 space-y-1">
+                                <li>• 5× faster queries with optimized models</li>
+                                <li>• ~40% lower monthly compute costs</li>
+                                <li>• Better governance with automated tests</li>
+                            </ul>
+                            
+                            <div class="flex gap-3">
+                                <a href="#" class="flex-1 bg-blue-600 text-white px-4 py-2 rounded-lg text-center hover:bg-blue-700 transition-colors text-sm">Demo</a>
+                                <a href="#" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-4 py-2 rounded-lg text-center hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors text-sm">Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="project-card animate-on-scroll bg-white dark:bg-gray-900 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-category="streaming warehousing">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">CDC Pipelines with Debezium</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">Near-real-time Oracle/Postgres changes streamed to Snowflake for fresh downstream analytics.</p>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded text-xs">Debezium</span>
+                                <span class="px-2 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded text-xs">Kafka Connect</span>
+                                <span class="px-2 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded text-xs">Snowflake</span>
+                            </div>
+                            
+                            <ul class="text-sm text-gray-600 dark:text-gray-400 mb-6 space-y-1">
+                                <li>• Reduced data staleness significantly</li>
+                                <li>• Resilient connectors with auto-recovery</li>
+                                <li>• Schema evolution awareness</li>
+                            </ul>
+                            
+                            <div class="flex gap-3">
+                                <a href="#" class="flex-1 bg-blue-600 text-white px-4 py-2 rounded-lg text-center hover:bg-blue-700 transition-colors text-sm">Demo</a>
+                                <a href="#" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-4 py-2 rounded-lg text-center hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors text-sm">Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4 -->
+                    <div class="project-card animate-on-scroll bg-white dark:bg-gray-900 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-category="mlops">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">Data Observability Framework</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">Monte Carlo / Great Expectations checks for schema drift, null spikes, and freshness SLAs.</p>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded text-xs">Monte Carlo</span>
+                                <span class="px-2 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded text-xs">Great Expectations</span>
+                                <span class="px-2 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded text-xs">Airflow</span>
+                            </div>
+                            
+                            <ul class="text-sm text-gray-600 dark:text-gray-400 mb-6 space-y-1">
+                                <li>• 60% fewer data quality incidents</li>
+                                <li>• Comprehensive auditability & lineage</li>
+                                <li>• Slack integration for real-time alerts</li>
+                            </ul>
+                            
+                            <div class="flex gap-3">
+                                <a href="#" class="flex-1 bg-blue-600 text-white px-4 py-2 rounded-lg text-center hover:bg-blue-700 transition-colors text-sm">Demo</a>
+                                <a href="#" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-4 py-2 rounded-lg text-center hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors text-sm">Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 5 -->
+                    <div class="project-card animate-on-scroll bg-white dark:bg-gray-900 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-category="cost-optimization">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">Cost-Optimized Spark Jobs</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">Partitioning, broadcast joins, caching strategy; job telemetry dashboards.</p>
+                            
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded text-xs">PySpark</span>
+                                <span class="px-2 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded text-xs">Databricks</span>
+                                <span class="px-2 py-1 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded text-xs">CloudWatch</span>
+                            </div>
+                            
+                            <ul class="text-sm text-gray-600 dark:text-gray-400 mb-6 space-y-1">
+                                <li>• 40% faster pipeline execution</li>
+                                <li>• 30% dev-time reduction via templates</li>
+                                <li>• Comprehensive job monitoring</li>
+                            </ul>
+                            
+                            <div class="flex gap-3">
+                                <a href="#" class="flex-1 bg-blue-600 text-white px-4 py-2 rounded-lg text-center hover:bg-blue-700 transition-colors text-sm">Demo</a>
+                                <a href="#" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-4 py-2 rounded-lg text-center hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors text-sm">Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Experience Section -->
+        <section id="experience" class="py-20 bg-white dark:bg-gray-900">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-bold mb-4">Professional Experience</h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Timeline line -->
+                    <div class="absolute left-4 md:left-1/2 transform md:-translate-x-px h-full w-0.5 bg-blue-600"></div>
+                    
+                    <!-- Experience Item 1 -->
+                    <div class="relative flex items-center mb-12 animate-on-scroll">
+                        <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-blue-600 rounded-full border-4 border-white dark:border-gray-900"></div>
+                        <div class="ml-12 md:ml-0 md:w-1/2 md:pr-8">
+                            <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                                <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                                    <h3 class="text-xl font-bold text-gray-900 dark:text-white">Software Engineer (Team Lead Resp.)</h3>
+                                    <span class="text-sm text-blue-600 dark:text-blue-400 font-medium">Aug 2022 – Jul 2023</span>
+                                </div>
+                                <p class="text-blue-600 dark:text-blue-400 font-medium mb-4">Prodapt Solutions</p>
+                                <ul class="text-gray-600 dark:text-gray-400 space-y-2">
+                                    <li>• Delivered real-time & batch pipelines (Kafka, Spark, Databricks) across multiple BUs</li>
+                                    <li>• Designed streaming ingestion for millions/day; enabled anomaly detection</li>
+                                    <li>• Migrated 40+ ETLs to Snowflake + dbt; 5× faster queries, ~40% cost reduction</li>
+                                    <li>• Added observability (Monte Carlo/GE) cutting incidents by 60%</li>
+                                    <li>• Standardized Airflow/dbt templates; 30% faster onboarding</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Experience Item 2 -->
+                    <div class="relative flex items-center mb-12 animate-on-scroll">
+                        <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-blue-600 rounded-full border-4 border-white dark:border-gray-900"></div>
+                        <div class="ml-12 md:ml-0 md:w-1/2 md:ml-auto md:pl-8">
+                            <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                                <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                                    <h3 class="text-xl font-bold text-gray-900 dark:text-white">Associate Software Engineer</h3>
+                                    <span class="text-sm text-blue-600 dark:text-blue-400 font-medium">Dec 2021 – Jul 2022</span>
+                                </div>
+                                <p class="text-blue-600 dark:text-blue-400 font-medium mb-4">Prodapt Solutions</p>
+                                <ul class="text-gray-600 dark:text-gray-400 space-y-2">
+                                    <li>• Databricks + Delta Lake ETL with ACID & time travel</li>
+                                    <li>• CDC with Debezium/Kafka → Snowflake to improve freshness</li>
+                                    <li>• Airflow-orchestrated S3 → Databricks ingestion; near real-time dashboards</li>
+                                    <li>• Spark optimizations: partitions, caching, broadcast joins (≈40% faster)</li>
+                                    <li>• CI/CD, tests, and Git workflows for reliable releases</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Experience Item 3 -->
+                    <div class="relative flex items-center mb-12 animate-on-scroll">
+                        <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-blue-600 rounded-full border-4 border-white dark:border-gray-900"></div>
+                        <div class="ml-12 md:ml-0 md:w-1/2 md:pr-8">
+                            <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                                <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                                    <h3 class="text-xl font-bold text-gray-900 dark:text-white">Associate Software Engineer</h3>
+                                    <span class="text-sm text-blue-600 dark:text-blue-400 font-medium">Mar 2019 – Nov 2021</span>
+                                </div>
+                                <p class="text-blue-600 dark:text-blue-400 font-medium mb-4">Sonata Software (Part-Time during B.Tech)</p>
+                                <ul class="text-gray-600 dark:text-gray-400 space-y-2">
+                                    <li>• PySpark + AWS Glue pipelines to Snowflake/BigQuery from 30+ sources</li>
+                                    <li>• Schema design + clustering/partitioning to halve compute costs</li>
+                                    <li>• Python/Shell automation to reduce manual ops by 80%</li>
+                                    <li>• BI dashboards (Power BI/Tableau); added DataHub lineage</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Experience Item 4 -->
+                    <div class="relative flex items-center animate-on-scroll">
+                        <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-blue-600 rounded-full border-4 border-white dark:border-gray-900"></div>
+                        <div class="ml-12 md:ml-0 md:w-1/2 md:ml-auto md:pl-8">
+                            <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-lg">
+                                <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                                    <h3 class="text-xl font-bold text-gray-900 dark:text-white">Data Analyst Intern</h3>
+                                    <span class="text-sm text-blue-600 dark:text-blue-400 font-medium">Sep 2018 – Feb 2019</span>
+                                </div>
+                                <p class="text-blue-600 dark:text-blue-400 font-medium mb-4">OkCredit</p>
+                                <ul class="text-gray-600 dark:text-gray-400 space-y-2">
+                                    <li>• EDA in Python/SQL to identify customer churn patterns</li>
+                                    <li>• Built predictive models for user engagement</li>
+                                    <li>• Created automated reporting dashboards</li>
+                                    <li>• Collaborated with product team on data-driven insights</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-50 dark:bg-gray-800">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-bold mb-4">Get In Touch</h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto rounded-full mb-8"></div>
+                    <p class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+                        I'm always interested in discussing new opportunities, innovative projects, or just connecting with fellow data professionals. Let's build something amazing together!
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="animate-on-scroll">
+                        <h3 class="text-2xl font-bold mb-6 text-gray-900 dark:text-white">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-gray-600 dark:text-gray-400">Email</p>
+                                    <a href="mailto:manoj8kalal@gmail.com" class="text-blue-600 dark:text-blue-400 hover:underline">manoj8kalal@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-gray-600 dark:text-gray-400">Phone</p>
+                                    <a href="tel:+16052020654" class="text-blue-600 dark:text-blue-400 hover:underline">+1 605 202-0654</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-gray-600 dark:text-gray-400">Location</p>
+                                    <p class="text-blue-600 dark:text-blue-400">USA</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-gray-600 dark:text-gray-400">LinkedIn</p>
+                                    <a href="https://www.linkedin.com/in/manoj-30088b214/" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline">linkedin.com/in/manoj-30088b214</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="animate-on-scroll">
+                        <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg">
+                            <h3 class="text-2xl font-bold mb-6 text-gray-900 dark:text-white">Let's Connect</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-6">
+                                Whether you're looking for a data engineering expert, want to discuss the latest in ML/AI, or explore collaboration opportunities, I'd love to hear from you.
+                            </p>
+                            <div class="space-y-4">
+                                <a href="mailto:manoj8kalal@gmail.com" class="w-full bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors flex items-center justify-center space-x-2">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span>Send Email</span>
+                                </a>
+                                <a href="./Manoj_kalal_resume.pdf" download class="w-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-6 py-3 rounded-lg hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors flex items-center justify-center space-x-2">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                    <span>Download Resume</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 dark:bg-black text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Manoj Kalal</h3>
+                    <p class="text-gray-400 mb-4">Data Engineer | AI/ML</p>
+                    <p class="text-gray-400">Building scalable data platforms and ML solutions that drive business impact.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+                        <li><a href="#skills" class="text-gray-400 hover:text-white transition-colors">Skills</a></li>
+                        <li><a href="#projects" class="text-gray-400 hover:text-white transition-colors">Projects</a></li>
+                        <li><a href="#experience" class="text-gray-400 hover:text-white transition-colors">Experience</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="mailto:manoj8kalal@gmail.com" class="text-gray-400 hover:text-white transition-colors" aria-label="Email">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/manoj-30088b214/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 Manoj Kalal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+</html>
